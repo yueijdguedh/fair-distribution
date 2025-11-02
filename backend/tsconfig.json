@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "target": "ES2020",
+    "module": "commonjs",
+    "strict": true,
+    "declaration": false,
+    "esModuleInterop": true,
+    "outDir": "./dist",
+    "baseUrl": ".",
+    "types": ["node"]
+  },
+  "include": ["./hardhat.config.ts", "./deploy", "./scripts", "./test", "./contracts", "./types"]
+}
+
+

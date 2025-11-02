@@ -1,0 +1,44 @@
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Node modules
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# TypeScript
+*.tsbuildinfo
+
+# Next.js
+frontend/.next
+frontend/out
+
+# Builds
+dist/
+build/
+
+# Hardhat / Ethers
+backend/cache
+backend/artifacts
+backend/build-info
+backend/coverage
+backend/typechain
+
+# Editors
+.vscode/
+.idea/
+
+
