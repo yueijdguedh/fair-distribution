@@ -11,6 +11,7 @@ import RewardsTab from "./components/RewardsTab";
 import AdminTab from "./components/AdminTab";
 
 export default function Page() {
+  // Main page component for fair distribution dApp
   const [activeTab, setActiveTab] = useState<string>("performance");
   
   const {

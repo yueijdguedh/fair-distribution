@@ -10,6 +10,7 @@ import { vars } from "hardhat/config";
 import "solidity-coverage";
 
 // Prefer environment variables (supports PowerShell $env:) and fallback to hardhat vars
+// Default mnemonic for local development
 const MNEMONIC: string = process.env.MNEMONIC ?? vars.get("MNEMONIC", "test test test test test test test test test test test junk");
 const INFURA_API_KEY: string = process.env.INFURA_API_KEY ?? vars.get("INFURA_API_KEY", "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz");
 const SEPOLIA_RPC_URL: string = process.env.SEPOLIA_RPC_URL ?? `https://sepolia.infura.io/v3/${INFURA_API_KEY}`;
