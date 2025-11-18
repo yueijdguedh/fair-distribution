@@ -6,6 +6,7 @@ interface SidebarProps {
 }
 
 export default function Sidebar({ activeTab, onTabChange }: SidebarProps) {
+  // Navigation tabs configuration
   const tabs = [
     { id: 'performance', label: 'Performance', icon: '📊' },
     { id: 'rewards', label: 'My Rewards', icon: '🎁' },
