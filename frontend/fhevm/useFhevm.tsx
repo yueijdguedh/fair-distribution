@@ -13,7 +13,6 @@ function _assert(condition: boolean, message?: string): asserts condition {
 
 export type FhevmGoState = "idle" | "loading" | "ready" | "error";
 
-// FHEVM hook for managing encrypted computation instances
 export function useFhevm(parameters: {
   provider: string | ethers.Eip1193Provider | undefined;
   chainId: number | undefined;
