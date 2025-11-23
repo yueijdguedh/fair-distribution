@@ -5,28 +5,23 @@
 }
 
 :root {
-  /* Background colors */
   --bg-primary: #000000;
   --bg-secondary: #1a1a1a;
   --bg-card: #0f0f0f;
   --bg-hover: #2a2a2a;
   
-  /* Cyan theme colors */
   --cyan-primary: #00ffff;
   --cyan-secondary: #00d4d4;
   --cyan-dark: #008888;
   
-  /* Orange theme colors */
   --orange-primary: #ff8800;
   --orange-secondary: #ff9933;
   --orange-dark: #cc6600;
   
-  /* Text colors */
   --text-primary: #ffffff;
   --text-secondary: #b0b0b0;
   --text-muted: #707070;
   
-  /* UI colors */
   --border-color: #333333;
   --success: #00ff88;
   --warning: #ffaa00;
